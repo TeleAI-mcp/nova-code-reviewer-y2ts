@@ -1,2 +1,3 @@
-# nova-code-reviewer-y2ts
-Automated issue comment bot repository
+# Nova Code Reviewer Y2Ts
+
+Automated issue comment bot repository.
